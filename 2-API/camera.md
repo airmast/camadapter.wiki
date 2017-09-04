@@ -222,9 +222,9 @@ Camera status
     ```javascript
       /* Models Xt */
       {
-        "color":"None",
+        "color":"whitehot",
         "color_system": "ntsc",
-        "image_format":"JPEG",
+        "image_format":"jpeg",
         "mode": "video",
         "ffc_mode": "auto",
         "isotherm": "on",
@@ -248,18 +248,18 @@ Camera status
     ```javascript
       /* Models X3, Z3 */
       {
-        "color":"None",
+        "color":"none",
         "color_system": "ntsc",
-        "image_format":"JPEG",
+        "image_format":"jpeg",
         "mode": "video",
         "ev":"0.0",
-        "digital_zoom":"X1",
+        "digital_zoom":"x1",
         "exposure_mode":"auto",
         "iso":"200",
-        "shutter":"0.0",
-        "video_format":"MOV",
-        "video_size":"3840x2160 (30fps)",
-        "white_balance":"Auto (3700K)",
+        "shutter":"1d1",
+        "video_format":"mov",
+        "video_size":"3840x2160p30",
+        "white_balance":"auto",
         "color_temperature": 3700,
         "success":true
       }
