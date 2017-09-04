@@ -1,7 +1,7 @@
-**[CamAdapter](Home)**  
+**[Home](Home)**  
 
-1. [Description](index-description)  
-2. [API](index-api)  
+1. [Description](Description)  
+2. [API](API)  
   2.1 [app](app)  
   2.2 [camera](camera)  
   2.3 [color](color)  
