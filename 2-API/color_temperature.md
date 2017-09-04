@@ -1,5 +1,3 @@
-color_temperature
-=====
 Set color temperature value
 
 * **POST**

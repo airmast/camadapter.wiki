@@ -1,5 +1,3 @@
-isotherm_upper
-=====
 Set isotherm upper value
 
 * **POST**

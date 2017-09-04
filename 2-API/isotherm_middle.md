@@ -1,5 +1,3 @@
-isotherm_middle
-=====
 Set isotherm middle value
 
 * **POST**

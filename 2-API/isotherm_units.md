@@ -1,5 +1,3 @@
-isotherm_units
-=====
 Set isotherm units
 
 * **POST**

@@ -1,5 +1,3 @@
-gain_mode
-=====
 Set gain mode
 
 * **POST**

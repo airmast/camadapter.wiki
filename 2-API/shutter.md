@@ -1,5 +1,3 @@
-shutter
-=====
 Set shutter value
 
 * **POST**

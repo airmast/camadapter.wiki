@@ -1,5 +1,3 @@
-white_balance
-=====
 Set white balance mode
 
 * **POST**

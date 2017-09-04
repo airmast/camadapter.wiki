@@ -1,5 +1,3 @@
-zenmuse
-=====
 Set used Zenmuse camera
 
 * **POST**

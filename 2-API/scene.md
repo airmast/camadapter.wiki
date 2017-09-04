@@ -1,5 +1,3 @@
-scene
-=====
 Set camera's scene type
 
 * **POST**

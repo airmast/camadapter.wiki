@@ -1,5 +1,3 @@
-shooting
-=====
 Recording video (or photo) to card
 
 * **POST**

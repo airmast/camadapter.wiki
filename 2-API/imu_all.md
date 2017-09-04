@@ -1,5 +1,3 @@
-imu_all
-=====
 IMU roll, pitch and yaw angles
 (used for gimbal positioning in some modes)
 

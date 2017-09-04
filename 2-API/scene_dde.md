@@ -1,5 +1,3 @@
-scene_dde
-=====
 Set digital detail enhancement
 
 * **POST**

@@ -1,5 +1,3 @@
-scene_brightness
-=====
 Set scene brightness
 
 * **POST**

@@ -1,5 +1,3 @@
-exposure_mode
-=====
 Set exposure mode
 
 * **POST**

@@ -1,5 +1,3 @@
-gimbal_mode
-=====
 Gimbal mode
 
 * **POST**

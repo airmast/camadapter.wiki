@@ -1,5 +1,3 @@
-gimbal_velocity
-=====
 Gimbal positioning
 
 * **POST**

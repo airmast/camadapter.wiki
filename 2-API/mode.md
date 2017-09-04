@@ -1,5 +1,3 @@
-mode
-=====
 Camera mode
 
 * **POST**

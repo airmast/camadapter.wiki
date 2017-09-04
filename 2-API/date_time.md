@@ -1,5 +1,3 @@
-date_time
-=====
 Set date and time
 
 * **POST**

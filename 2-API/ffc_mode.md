@@ -1,5 +1,3 @@
-ffc_mode
-=====
 Set flat-field correction mode
 
 * **POST**

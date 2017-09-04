@@ -1,5 +1,3 @@
-measure_temperature
-=====
 Enable or disable temperature measurement
 
 * **POST**

@@ -1,5 +1,3 @@
-camera
-=====
 Camera status
 
 * **POST**

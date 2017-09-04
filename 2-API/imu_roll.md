@@ -1,5 +1,3 @@
-imu_roll
-=====
 IMU roll angle
 (used for gimbal positioning in some modes)
 

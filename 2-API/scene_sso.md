@@ -1,5 +1,3 @@
-scene_sso
-=====
 Set smart scene optimization
 
 * **POST**

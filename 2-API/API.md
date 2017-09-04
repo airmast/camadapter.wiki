@@ -1,5 +1,3 @@
-API
-=====
 
 * Command: POST request with empty data (data sent with POST request does not matter)
 * Info: GET request

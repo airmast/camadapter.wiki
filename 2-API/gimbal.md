@@ -1,5 +1,3 @@
-gimbal
-=====
 Gimbal orientation
 
 * **POST**

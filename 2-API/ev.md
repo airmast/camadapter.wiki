@@ -1,5 +1,3 @@
-ev
-=====
 Set exposure value
 
 * **POST**

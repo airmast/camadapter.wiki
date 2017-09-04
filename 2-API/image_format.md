@@ -1,5 +1,3 @@
-image_format
-=====
 Set image format
 
 * **POST**

@@ -1,5 +1,3 @@
-isotherm_lower
-=====
 Set isotherm lower value
 
 * **POST**

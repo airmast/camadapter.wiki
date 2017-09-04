@@ -1,5 +1,3 @@
-video_format
-=====
 Set video format
 
 * **POST**

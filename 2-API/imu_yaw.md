@@ -1,5 +1,3 @@
-imu_yaw
-=====
 IMU yaw angle
 (used for gimbal positioning in some modes)
 

@@ -1,5 +1,3 @@
-video_size
-=====
 Set video resolution and FPS
 
 * **POST**

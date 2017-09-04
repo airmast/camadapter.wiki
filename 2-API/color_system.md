@@ -1,5 +1,3 @@
-color_system
-=====
 Set NTSC or PAL color system
 
 * **POST**

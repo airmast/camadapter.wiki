@@ -1,5 +1,3 @@
-roi
-=====
 Set camera's region of interest
 
 * **POST**

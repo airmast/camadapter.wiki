@@ -1,5 +1,3 @@
-magnification
-=====
 Set magnification
 
 * **POST**

@@ -1,5 +1,3 @@
-isotherm
-=====
 Enable or disable isotherm
 
 * **POST**

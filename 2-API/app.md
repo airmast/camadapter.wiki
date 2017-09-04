@@ -1,5 +1,3 @@
-app
-=====
 Get application info or reset application video stream
 
 * **POST**

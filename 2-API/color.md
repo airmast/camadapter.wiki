@@ -1,5 +1,3 @@
-color
-=====
 Color mode
 
 * **POST**

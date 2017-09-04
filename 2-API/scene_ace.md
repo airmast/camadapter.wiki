@@ -1,5 +1,3 @@
-scene_ace
-=====
 Set active contrast enhancement
 
 * **POST**

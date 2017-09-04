@@ -1,5 +1,3 @@
-scene_contrast
-=====
 Set scene contrast
 
 * **POST**

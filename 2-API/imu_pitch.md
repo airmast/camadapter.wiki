@@ -1,5 +1,3 @@
-imu_pitch
-=====
 IMU pitch angle
 (used for gimbal positioning in some modes)
 
